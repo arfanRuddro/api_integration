@@ -1,0 +1,1 @@
+String APIBASEURL="https://jsonplaceholder.typicode.com";
